@@ -375,7 +375,7 @@
         const goc = byMa[m.ma] || {};
         const coTick = goc.visibility && (goc.visibility.order || goc.visibility.pickup);
         const p = Object.assign({ dvt: '', loai: '' }, macDinh(), coTick ? { stores: goc.stores, visibility: goc.visibility } : {}, {
-          ma: m.ma, ten: m.ten, nhom: m.nhom, img: m.anhRieng ? m.img : (goc.img || m.img), moi: !!m.moi, bestPoster: !!m.best, anhThem: m.anhThem || [],
+          ma: m.ma, ten: m.ten, nhom: m.nhom, img: m.anhRieng ? m.img : (goc.img || m.img), moi: !!m.moi, hot: !!m.hot, bestPoster: !!m.best, anhThem: m.anhThem || [],
           dvt: goc.dvt || '', loai: goc.loai || '', mo_ta: m.mo_ta || goc.mo_ta || '',
           gia: m.sizes ? Math.min.apply(null, m.sizes.map(x => x[1])) : m.gia
         });
@@ -590,7 +590,7 @@
       }).map(category => `<section class="menu-section"><h3>${NHOM_ICON[category] || '🍰'} ${category}</h3><div class="product-grid">${grouped[category].map(product => {
             const imageUrl = product.img || '';
             const imgTag = imageUrl ? `<div class="product-image"><img src="${imageUrl}" alt="${product.ten}" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400?text=No+Image'"></div>` : `<div class="product-image"><span>🍰</span></div>`;
-            const badges = `<div class="card-badges">${product.moi ? '<span class="badge bestseller-badge" style="background:#e23a3a;color:#fff">NEW</span>' : ''}${isBestSeller(product) ? '<span class="badge bestseller-badge">⭐ Best Seller</span>' : ''}</div>`;
+            const badges = `<div class="card-badges">${product.hot ? '<span class="badge bestseller-badge" style="background:linear-gradient(135deg,#ff6a00,#e2231a);color:#fff">🔥 HOT</span>' : ''}${product.moi ? '<span class="badge bestseller-badge" style="background:#e23a3a;color:#fff">NEW</span>' : ''}${isBestSeller(product) ? '<span class="badge bestseller-badge">⭐ Best Seller</span>' : ''}</div>`;
             return `<article class="product-card" data-product-id="${product.ma}">${badges}${messengerButtonHtml(product)}${imgTag}<div class="product-info"><h4>${product.ten}</h4><p>${product.mo_ta || product.loai || 'Không có mô tả'}</p></div><div class="product-meta"><span class="tag">${product.dvt || ''}</span><span class="tag">${product.loai || ''}</span></div><div class="product-footer"><div class="product-price">${giaThe(product)}</div>${product.gia === 0 ? contactMessengerBtnHtml(product) : ''}</div></article>`;
           }).join('')}</div></section>`).join('');
       container.innerHTML = sections;
