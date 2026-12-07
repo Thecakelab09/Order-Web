@@ -80,7 +80,12 @@
     .modal-card { background: #fff; border-radius: 24px; max-width: 900px; width: 100%; max-height: 90vh; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; position: relative; }
     .modal-close { position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font-size: 18px; font-weight: 700; cursor: pointer; line-height: 1; display: flex; align-items: center; justify-content: center; z-index: 1; }
     .modal-image { width: 100%; height: 100%; min-height: 260px; max-height: 90vh; background: var(--cream-2); display: flex; align-items: center; justify-content: center; }
-    .modal-image img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .modal-image { position: relative; }
+    .modal-image > img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .modal-thumbs { position: absolute; left: 12px; bottom: 12px; display: flex; gap: 8px; }
+    .modal-thumb { width: 56px; height: 56px; padding: 0; border: 2px solid #fff; border-radius: 10px; overflow: hidden; cursor: pointer; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.18); opacity: .75; }
+    .modal-thumb.active { border-color: var(--blue); opacity: 1; }
+    .modal-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .modal-body { padding: 28px; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; }
     .modal-body h3 { margin: 0; font-size: 24px; }
     .modal-body .product-price { padding: 0; font-size: 22px; }
@@ -370,7 +375,7 @@
         const goc = byMa[m.ma] || {};
         const coTick = goc.visibility && (goc.visibility.order || goc.visibility.pickup);
         const p = Object.assign({ dvt: '', loai: '' }, macDinh(), coTick ? { stores: goc.stores, visibility: goc.visibility } : {}, {
-          ma: m.ma, ten: m.ten, nhom: m.nhom, img: m.anhRieng ? m.img : (goc.img || m.img), moi: !!m.moi, bestPoster: !!m.best,
+          ma: m.ma, ten: m.ten, nhom: m.nhom, img: m.anhRieng ? m.img : (goc.img || m.img), moi: !!m.moi, bestPoster: !!m.best, anhThem: m.anhThem || [],
           dvt: goc.dvt || '', loai: goc.loai || '', mo_ta: m.mo_ta || goc.mo_ta || '',
           gia: m.sizes ? Math.min.apply(null, m.sizes.map(x => x[1])) : m.gia
         });
@@ -594,9 +599,16 @@
       modalProduct = product;
       const modal = document.getElementById('productModal');
       const imageUrl = product.img || '';
+      const dsAnh = imageUrl ? [imageUrl].concat(product.anhThem || []) : [];
       document.getElementById('modalImage').innerHTML = imageUrl
-        ? `<img src="${imageUrl}" alt="${product.ten}" onerror="this.src='https://via.placeholder.com/600x600?text=No+Image'">`
+        ? `<img src="${imageUrl}" alt="${product.ten}" onerror="this.src='https://via.placeholder.com/600x600?text=No+Image'">` +
+          (dsAnh.length > 1 ? `<div class="modal-thumbs">${dsAnh.map((u, i) => `<button type="button" class="modal-thumb${i === 0 ? ' active' : ''}" data-src="${u}"><img src="${u}" alt=""></button>`).join('')}</div>` : '')
         : '<span style="font-size:64px">🍰</span>';
+      document.querySelectorAll('#modalImage .modal-thumb').forEach(b => b.addEventListener('click', e => {
+        e.stopPropagation();
+        document.querySelector('#modalImage > img').src = b.dataset.src;
+        document.querySelectorAll('#modalImage .modal-thumb').forEach(x => x.classList.toggle('active', x === b));
+      }));
       document.getElementById('modalName').textContent = product.ten;
       const vs = sizeHienThi(product);
       modalVariant = vs[0];
