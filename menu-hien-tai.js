@@ -17,6 +17,7 @@ window.MENU_HIEN_TAI = [
   { ma: '10101075', ten: 'Sữa Chua Nho Xanh', nhom: 'BÁNH KEM SINH NHẬT', img: 'img/menu/sn_nhoxanh.jpg', sizes: [['Family', 619000, '10101075'], ['Friends', 739000], ['Party', 919000]] },
   { ma: '10101039', ten: 'Hoa Quả #3', nhom: 'BÁNH KEM SINH NHẬT', img: 'img/menu/sn_hoaqua.jpg', sizes: [['Family', 619000, '10101039'], ['Friends', 739000], ['Party', 919000]] },
   // ===== MINICAKE =====
+  { ma: 'MC-CLOUD', ten: 'Chocolate Cloud Cake', gia: 85000, nhom: 'BÁNH KEM NHỎ', img: 'img/menu/mc_cloudcake.jpg', anhRieng: 1, moi: 1, mo_ta: 'Cốt chocolate ẩm mềm, nhân kem chocolate, phủ lớp kem sữa mềm như mây' },
   { ma: '10201079', ten: 'Bánh Triple DOU', gia: 70000, nhom: 'BÁNH KEM NHỎ', img: 'https://drive.google.com/thumbnail?id=1nw5-UWkKkM8-3deeunh-fiMHPtHxQqLD&sz=w1000', anhRieng: 1, moi: 1 },
   { ma: 'MC-CXPM', ten: 'Chanh Xanh Phomai', gia: 70000, nhom: 'BÁNH KEM NHỎ', img: 'img/menu/mc_chanhxanh.jpg', moi: 1 },
   { ma: 'MC-HTXKC', ten: 'Hồng Trà Xoài Kem Cheese', gia: 80000, nhom: 'BÁNH KEM NHỎ', img: 'img/menu/mc_hongtraxoai.jpg', moi: 1 },
