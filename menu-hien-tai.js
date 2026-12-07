@@ -19,8 +19,8 @@ window.MENU_HIEN_TAI = [
   // ===== MINICAKE =====
   { ma: '10201084', ten: 'Chocolate Cloud Cake', gia: 85000, nhom: 'BÁNH KEM NHỎ', img: 'img/menu/mc_cloudcake.jpg', anhRieng: 1, moi: 1 },
   { ma: '10201079', ten: 'Bánh Triple DOU', gia: 70000, nhom: 'BÁNH KEM NHỎ', img: 'https://drive.google.com/thumbnail?id=1nw5-UWkKkM8-3deeunh-fiMHPtHxQqLD&sz=w1000', anhRieng: 1, moi: 1 },
-  { ma: '10201080', ten: 'Chanh Xanh Phomai', gia: 70000, nhom: 'BÁNH KEM NHỎ', img: 'img/menu/mc_chanhxanh.jpg', moi: 1 },
-  { ma: '10201082', ten: 'Hồng Trà Xoài Kem Cheese', gia: 80000, nhom: 'BÁNH KEM NHỎ', img: 'img/menu/mc_hongtraxoai.jpg', moi: 1 },
+  { ma: '10201080', ten: 'Chanh Xanh Phomai', gia: 70000, nhom: 'BÁNH KEM NHỎ', img: 'img/menu/mc_chanhxanh.jpg', anhRieng: 1, moi: 1 },
+  { ma: '10201082', ten: 'Hồng Trà Xoài Kem Cheese', gia: 80000, nhom: 'BÁNH KEM NHỎ', img: 'img/menu/mc_hongtraxoai.jpg', anhRieng: 1, moi: 1 },
   { ma: '10201083', ten: 'Việt Quất Custard Chanh Vàng', gia: 70000, nhom: 'BÁNH KEM NHỎ', img: 'img/menu/mc_vietquat.jpg', anhRieng: 1, moi: 1 },
   { ma: '10201066', ten: 'Tropical Panna Cotta', gia: 55000, nhom: 'BÁNH KEM NHỎ', img: 'img/menu/mc_pannacotta.jpg', anhRieng: 1 },
   { ma: '10201078', ten: 'Bánh Trà Nhài Nho Xanh', gia: 75000, nhom: 'BÁNH KEM NHỎ', img: 'img/menu/mc_tranhai.jpg', anhRieng: 1 },
