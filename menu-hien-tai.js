@@ -15,6 +15,7 @@ window.MENU_HIEN_TAI = [
   { ma: '10101092', ten: 'Chanh Xanh Phô Mai', nhom: 'BÁNH KEM SINH NHẬT', img: 'img/menu/sn_chanhxanh.jpg', sizes: [['Family', 569000, '10101092'], ['Friends', 689000], ['Party', 919000]] },
   { ma: '10101086', ten: 'Ô Long Nhài Dưa Lưới', nhom: 'BÁNH KEM SINH NHẬT', img: 'img/menu/sn_olong.jpg', sizes: [['Family', 569000, '10101086'], ['Friends', 689000], ['Party', 919000]] },
   { ma: '10101059', ten: 'Matcha Dâu', nhom: 'BÁNH KEM SINH NHẬT', img: '', sizes: [['Family', 619000, '10101059'], ['Friends', 739000], ['Party', 919000]] },
+  { ma: '10101057', ten: 'Matcha Dừa Phúc Bồn Tử', nhom: 'BÁNH KEM SINH NHẬT', img: '', sizes: [['Family', 619000, '10101057'], ['Friends', 739000], ['Party', 919000]] },
   { ma: '10101075', ten: 'Sữa Chua Nho Xanh', nhom: 'BÁNH KEM SINH NHẬT', img: 'img/menu/sn_nhoxanh.jpg', sizes: [['Family', 619000, '10101075'], ['Friends', 739000], ['Party', 919000]] },
   { ma: '10101094', ten: 'Chocolate Rum', nhom: 'BÁNH KEM SINH NHẬT', img: '', sizes: [['Family', 619000, '10101094'], ['Friends', 739000], ['Party', 919000]] },
   { ma: '10101027', ten: 'Sữa Chua Dâu', nhom: 'BÁNH KEM SINH NHẬT', img: '', sizes: [['Family', 619000, '10101027'], ['Friends', 739000], ['Party', 919000]] },
