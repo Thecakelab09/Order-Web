@@ -393,8 +393,8 @@
       if (vs.length < 2) return fmtVND(vs[0].gia);
       return 'Từ ' + fmtVND(Math.min.apply(null, vs.map(v => v.gia)));
     }
-    const NHOM_ORDER = ["BÁNH KEM SINH NHẬT","BÁNH SINH NHẬT THIẾT KẾ","BÁNH KEM NHỎ","BÁNH MÌ","BÁNH QUY"];
-    const NHOM_ICON = {"BÁNH KEM SINH NHẬT":"🎁","BÁNH SINH NHẬT THIẾT KẾ":"🎨","BÁNH KEM NHỎ":"🎂","BÁNH MÌ":"🥐","BÁNH QUY":"🍪"};
+    const NHOM_ORDER = ["BỘ SƯU TẬP GIÁNG SINH","BÁNH KEM SINH NHẬT","BÁNH SINH NHẬT THIẾT KẾ","BÁNH KEM NHỎ","BÁNH MÌ","BÁNH QUY"];
+    const NHOM_ICON = {"BỘ SƯU TẬP GIÁNG SINH":"🎄","BÁNH KEM SINH NHẬT":"🎁","BÁNH SINH NHẬT THIẾT KẾ":"🎨","BÁNH KEM NHỎ":"🎂","BÁNH MÌ":"🥐","BÁNH QUY":"🍪"};
     const CATEGORY_MERGE = { "ĐỒ ĂN KÈM": "BÁNH MÌ" };
     function categoryOf(product) { const key = product.nhom || 'Khác'; return CATEGORY_MERGE[key] || key; }
     function isSizeCouple(product) { return (product.variants || [product]).every(v => /size\s*couple/i.test(v.ten || '') || (v.sizeLabel || '').toLowerCase() === 'couple'); }
@@ -490,6 +490,7 @@
       });
     }
     const CATEGORY_ROWS = [
+      ['BỘ SƯU TẬP GIÁNG SINH'],
       ['BÁNH KEM SINH NHẬT', 'BÁNH SINH NHẬT THIẾT KẾ'],
       ['BÁNH KEM NHỎ', 'BÁNH MÌ', 'BÁNH QUY']
     ];
