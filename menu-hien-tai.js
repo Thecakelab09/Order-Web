@@ -19,7 +19,7 @@ window.MENU_HIEN_TAI = [
   { ma: '10101102', ten: 'Lê Mật Ong', nhom: 'BÁNH KEM SINH NHẬT', img: 'img/menu/sn_lematong.jpg', moi: 1, sizes: [['Family', 569000, '10101102'], ['Friends', 689000, '10101103'], ['Party', 919000]] },
   { ma: '10101100', ten: 'Bailey Hạnh Nhân', nhom: 'BÁNH KEM SINH NHẬT', img: 'img/menu/sn_bailey.jpg', moi: 1, sizes: [['Family', 569000, '10101100'], ['Friends', 689000, '10101101'], ['Party', 919000]] },
   { ma: '10101104', ten: 'Houjicha Cam Quýt', nhom: 'BÁNH KEM SINH NHẬT', img: 'img/menu/sn_houjicha.jpg', moi: 1, sizes: [['Family', 569000, '10101104'], ['Friends', 689000, '10101105'], ['Party', 919000]] },
-  { ma: '10101098', ten: 'Lựu Phúc Bồn Tử', nhom: 'BÁNH KEM SINH NHẬT', img: 'img/menu/sn_luu.jpg', moi: 1, sizes: [['Family', 569000, '10101098'], ['Friends', 689000, '10101099'], ['Party', 919000]] },
+//  { ma: '10101098', ten: 'Lựu Phúc Bồn Tử', nhom: 'BÁNH KEM SINH NHẬT', img: 'img/menu/sn_luu.jpg', moi: 1, sizes: [['Family', 569000, '10101098'], ['Friends', 689000, '10101099'], ['Party', 919000]] },
   { ma: '10101088', ten: 'Chanh Leo Xoài Dừa', nhom: 'BÁNH KEM SINH NHẬT', img: '', sizes: [['Family', 569000, '10101088'], ['Friends', 689000], ['Party', 919000]] },
   { ma: '10101001', ten: 'Xoài Cheese', nhom: 'BÁNH KEM SINH NHẬT', img: 'img/menu/sn_xoaicheese.jpg', sizes: [['Family', 619000, '10101001'], ['Friends', 739000], ['Party', 919000]] },
   { ma: '10101080', ten: 'Xoài Dừa Mẫu Phin', nhom: 'BÁNH KEM SINH NHẬT', img: 'img/menu/sn_xoaidua.jpg', best: 1, sizes: [['Family', 619000, '10101080'], ['Friends', 739000], ['Party', 919000]] },
